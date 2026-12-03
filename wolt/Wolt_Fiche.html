@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarfati Wolt Menu</title>
+<style>
+  :root { --bg:#f8f4ee; --card:#fff; --line:#e6ddd2; --red:#8c2f24; --ink:#1f1a17; --muted:#5e5650; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#1c1917; --card:#26221f; --line:#3a332e; --red:#e0816f; --ink:#f3ede6; --muted:#b9aea4; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Arial, "Liberation Sans", sans-serif; line-height:1.5; }
+  .wrap { max-width:760px; margin:0 auto; padding:24px 16px 40px; }
+  h1 { color:var(--red); font-family:Georgia, serif; letter-spacing:4px; margin:0 0 4px; }
+  h2 { margin:32px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; }
+  .note { color:var(--muted); font-size:14px; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin:10px 0; }
+  .row { display:flex; justify-content:space-between; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  .name { font-weight:700; }
+  .price { color:var(--red); font-weight:700; white-space:nowrap; }
+  .en { direction:ltr; text-align:left; color:var(--muted); font-size:14px; }
+  .photo { font-size:12px; color:var(--muted); direction:ltr; text-align:left; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); }
+  td { padding:8px 10px; border-top:1px solid var(--line); }
+  td.en { width:50%; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SARFATI · Wolt</h1>
+  <div class="note">כל הטקסטים, המחירים והתמונות להעתקה ל-Wolt · Textes, prix et photos à copier dans Wolt</div>
+
+  <h2>כריכים · Sandwiches</h2>
+  <div class="item"><div class="row"><span class="name">כריך טורקי דואו · Turkey Duo</span><span class="price">₪53</span></div>
+    <div>פסטרמה הודו בדבש ופסטרמה הודו גחלים, דל שומן</div>
+    <div class="en">Honey turkey &amp; charcoal turkey pastrami, low fat</div>
+    <div class="photo">📷 01_Turkey_Duo.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">כריך טוסקנה · Toscana</span><span class="price">₪56</span></div>
+    <div>פסטרמה איטלקית והודו</div>
+    <div class="en">Italian pastrami and turkey</div>
+    <div class="photo">📷 02_Toscana.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">כריך שף פרימיום · Chef's Premium</span><span class="price">₪62</span></div>
+    <div>מיקס רוסטביף, קורנביף, פיקל טבעי וכתף מפולפל</div>
+    <div class="en">A mix of roast beef, corned beef, natural pickle and peppered shoulder</div>
+    <div class="photo">📷 03_Chefs_Premium.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">כריך ניו יורק בריסקט · New York Brisket</span><span class="price">₪59</span></div>
+    <div>פיקל מעושן ופיקל טבעי</div>
+    <div class="en">Smoked and natural pickled beef</div>
+    <div class="photo">📷 04_New_York_Brisket.jpg</div></div>
+
+  <h2>מגשים · Platters</h2>
+  <div class="item"><div class="row"><span class="name">אפריטיף דלי · Aperitif Deli</span><span class="price">₪76</span></div>
+    <div>מיקס פסטרמות ונקניקים (כ-150 גר'): רוסטביף, קורנביף, הודו ונקניק צרפתי. בליווי לחם, רטבי הבית וחמוצים.</div>
+    <div class="en">Assorted cold cuts (approx. 150 g): roast beef, corned beef, turkey and French sausage. Served with bread, house sauces and pickles.</div>
+    <div class="photo">📷 05_Aperitif_Deli.jpg</div></div>
+
+  <h2>רטבים · Sauces</h2>
+  <div class="note">להוסיף לכל הכריכים · À ajouter comme option sur chaque sandwich</div>
+  <div class="item">
+    <div class="name">בחרו עד 3 רטבים בחינם, כל רוטב נוסף ₪1</div>
+    <div class="en"><b>Choose any 3 sauces. Each additional sauce is ₪1.</b></div>
+  </div>
+  <table>
+    <tr><td>ברביקיו</td><td class="en">BBQ sauce</td></tr>
+    <tr><td>קטשופ</td><td class="en">Ketchup</td></tr>
+    <tr><td>צ׳ילי מתוק</td><td class="en">Sweet chili sauce</td></tr>
+    <tr><td>שום קונפי</td><td class="en">Confit garlic</td></tr>
+    <tr><td>איולי שום</td><td class="en">Garlic aioli</td></tr>
+    <tr><td>אריסה</td><td class="en">Harissa</td></tr>
+    <tr><td>ממרח חלפיניו</td><td class="en">Jalapeño spread</td></tr>
+  </table>
+
+  <h2>תוספות · Extras</h2>
+  <div class="item"><div class="row"><span class="name">חמאה טבעונית · Vegan butter</span><span class="price">+₪2</span></div>
+    <div class="en">Vegan butter – ₪2 extra.</div></div>
+
+  <h2>נקניקים במשקל · By weight (ל-100 גר' / per 100 g)</h2>
+  <div class="item"><div class="row"><span class="name">הודו בדבש · Honey Turkey</span><span class="price">₪15.40</span></div><div class="photo">📷 10_Honey_Turkey.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">הודו גחלים · Charcoal Turkey</span><span class="price">₪15.40</span></div><div class="photo">📷 11_Charcoal_Turkey.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">פסטרמה איטלקית · Italian Pastrami</span><span class="price">₪17.70</span></div><div class="photo">📷 12_Italian_Pastrami.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">קורנביף · Corned Beef</span><span class="price">₪17.70</span></div><div class="photo">📷 13_Corned_Beef.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">סלאמי איטלקי · Italian Salami</span><span class="price">₪17.70</span></div><div class="photo">📷 14_Italian_Salami.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">כתף מפולפל · Peppered Shoulder</span><span class="price">₪19.90</span></div><div class="photo">📷 15_Peppered_Shoulder.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">רוסטביף · Roast Beef</span><span class="price">₪19.90</span></div><div class="photo">📷 16_Roast_Beef.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">פיקל טבעי · Natural Pickle</span><span class="price">₪21.30</span></div><div class="photo">📷 17_Natural_Pickle.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">נקניק רוזט · Rosette</span><span class="price">₪32.90</span></div><div class="photo">📷 18_Rosette.jpg</div></div>
+  <div class="item"><div class="row"><span class="name">נקניק צרפתי · French Sausage</span><span class="price">₪32.90</span></div><div class="photo">📷 19_French_Sausage.jpg</div></div>
+</div>
+</body>
+</html>
